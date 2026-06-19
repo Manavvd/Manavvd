@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Manav 👋🏻
 
-<!--
-**Manavvd/Manavvd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master of Marketing, UWA Business School
 
-Here are some ideas to get you started:
+📊 Currently Learning
+- SQL
+- Excel
+- Power BI
+- Marketing Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interested In
+- Marketing Analyst
+- Business Analyst
+- Growth Analyst
+- Digital Analytics
+
+📍 Perth, Australia
+
+## Projects
+Coming Soon:
+- SQL Sales Analysis
+- Marketing Dashboard (Power BI)
+- FIA Marketing Audit Case Study
+
+## Connect
+LinkedIn: www.linkedin.com/in/manavdhandhi
